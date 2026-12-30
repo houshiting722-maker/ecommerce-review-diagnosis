@@ -1,0 +1,38 @@
+{
+  "alpha": 0.05,
+  "pairs": [
+    {
+      "a": "NB",
+      "b": "LR",
+      "a_only": 224,
+      "b_only": 219,
+      "n01": 219,
+      "n10": 224,
+      "chi2": 0.0361,
+      "p": 0.8493,
+      "significant": false
+    },
+    {
+      "a": "NB",
+      "b": "SVM",
+      "a_only": 232,
+      "b_only": 232,
+      "n01": 232,
+      "n10": 232,
+      "chi2": 0.0022,
+      "p": 1.0,
+      "significant": false
+    },
+    {
+      "a": "LR",
+      "b": "SVM",
+      "a_only": 64,
+      "b_only": 69,
+      "n01": 69,
+      "n10": 64,
+      "chi2": 0.1203,
+      "p": 0.728854,
+      "significant": false
+    }
+  ]
+}

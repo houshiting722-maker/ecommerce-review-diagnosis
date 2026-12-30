@@ -1,0 +1,40 @@
+# Python 环境、缓存与构建输出
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+build/
+dist/
+
+# IDE 与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*.docx
+~$*.xlsx
+
+# 凭据与临时文件
+.env
+.env.*
+.streamlit/secrets.toml
+*.log
+
+# 原始评论和本地未脱敏预测
+/online_shopping_10_cats.csv
+/results/predictions.csv
+
+# 课程材料、本地展示旧图与工具元数据
+*.docx
+*.pdf
+*.rar
+*.zip
+*.ris
+/网络评论情感分类参考文献（2024-2026）.*
+/classification.png
+/evaluation.png
+/overview.png
+/figures/
+/.github/modernize/
